@@ -1,323 +1,323 @@
 {
-  "updated": "2026-12-21 14:55",
+  "updated": "2026-12-22 09:48",
   "premiumMap": {
-    "SZ164824": {
-      "est": 1.371,
-      "est_date": "2026-12-18",
-      "premium": -1.57,
-      "ref_premium": -1.54
-    },
-    "SZ160639": {
-      "est": 0.845,
+    "SZ160644": {
+      "est": 1.35,
       "est_date": "2026-12-21",
-      "premium": -0.9,
-      "ref_premium": null
-    },
-    "SH501018": {
-      "est": 1.907,
-      "est_date": "2026-12-18",
-      "premium": -0.7,
-      "ref_premium": -0.78
-    },
-    "SZ163208": {
-      "est": 1.31,
-      "est_date": "2026-12-18",
-      "premium": -0.67,
-      "ref_premium": -0.7
-    },
-    "SZ168204": {
-      "est": 2.05,
-      "est_date": "2026-12-21",
-      "premium": -0.64,
-      "ref_premium": null
+      "premium": -1.5,
+      "ref_premium": -1.24
     },
     "SZ160717": {
-      "est": 0.654,
-      "est_date": "2026-12-21",
-      "premium": -0.56,
+      "est": 0.653,
+      "est_date": "2026-12-22",
+      "premium": -1.24,
       "ref_premium": null
     },
     "SZ160416": {
-      "est": 2.083,
-      "est_date": "2026-12-18",
-      "premium": -0.56,
-      "ref_premium": -0.59
-    },
-    "SZ163113": {
-      "est": 0.827,
+      "est": 2.113,
       "est_date": "2026-12-21",
-      "premium": -0.54,
+      "premium": -1.17,
+      "ref_premium": -1.14
+    },
+    "SZ164824": {
+      "est": 1.363,
+      "est_date": "2026-12-21",
+      "premium": -1.13,
+      "ref_premium": -1.1
+    },
+    "SZ161129": {
+      "est": 1.82,
+      "est_date": "2026-12-21",
+      "premium": -1.0,
+      "ref_premium": -0.96
+    },
+    "SH501018": {
+      "est": 1.923,
+      "est_date": "2026-12-21",
+      "premium": -0.92,
+      "ref_premium": -0.89
+    },
+    "SZ162411": {
+      "est": 0.843,
+      "est_date": "2026-12-21",
+      "premium": -0.9,
+      "ref_premium": -0.87
+    },
+    "SZ160723": {
+      "est": 2.187,
+      "est_date": "2026-12-21",
+      "premium": -0.9,
+      "ref_premium": -0.87
+    },
+    "SH501025": {
+      "est": 1.816,
+      "est_date": "2026-12-22",
+      "premium": -0.78,
+      "ref_premium": null
+    },
+    "SZ164906": {
+      "est": 0.797,
+      "est_date": "2026-12-21",
+      "premium": -0.76,
+      "ref_premium": -0.37
+    },
+    "SZ163208": {
+      "est": 1.326,
+      "est_date": "2026-12-21",
+      "premium": -0.74,
+      "ref_premium": -0.71
+    },
+    "SZ160719": {
+      "est": 1.597,
+      "est_date": "2026-12-21",
+      "premium": -0.65,
+      "ref_premium": -0.62
+    },
+    "SZ161227": {
+      "est": 1.261,
+      "est_date": "2026-12-22",
+      "premium": -0.63,
       "ref_premium": null
     },
     "SZ161831": {
-      "est": 0.639,
-      "est_date": "2026-12-21",
-      "premium": -0.52,
+      "est": 0.64,
+      "est_date": "2026-12-22",
+      "premium": -0.56,
       "ref_premium": null
     },
-    "SZ160924": {
-      "est": 0.877,
-      "est_date": "2026-12-21",
-      "premium": -0.51,
-      "ref_premium": null
-    },
-    "SZ160723": {
-      "est": 2.166,
-      "est_date": "2026-12-18",
-      "premium": -0.49,
-      "ref_premium": -0.52
-    },
-    "SH501025": {
-      "est": 1.805,
-      "est_date": "2026-12-21",
+    "SZ163113": {
+      "est": 0.827,
+      "est_date": "2026-12-22",
       "premium": -0.49,
       "ref_premium": null
     },
-    "SZ161129": {
-      "est": 1.801,
-      "est_date": "2026-12-18",
-      "premium": -0.49,
-      "ref_premium": -0.52
-    },
-    "SZ160706": {
-      "est": 1.046,
-      "est_date": "2026-12-21",
-      "premium": -0.48,
-      "ref_premium": null
-    },
-    "SZ161227": {
-      "est": 1.259,
-      "est_date": "2026-12-21",
-      "premium": -0.48,
-      "ref_premium": null
-    },
-    "SZ160632": {
-      "est": 0.292,
-      "est_date": "2026-12-21",
-      "premium": -0.47,
-      "ref_premium": null
-    },
-    "SZ162412": {
-      "est": 0.603,
-      "est_date": "2026-12-21",
-      "premium": -0.47,
-      "ref_premium": null
-    },
-    "SZ168401": {
-      "est": 3.458,
-      "est_date": "2026-12-21",
-      "premium": -0.47,
-      "ref_premium": null
-    },
-    "SZ161032": {
-      "est": 2.212,
-      "est_date": "2026-12-21",
+    "SZ160639": {
+      "est": 0.842,
+      "est_date": "2026-12-22",
       "premium": -0.46,
       "ref_premium": null
     },
-    "SZ161005": {
-      "est": 2.53,
-      "est_date": "2026-12-21",
-      "premium": -0.44,
-      "ref_premium": null
-    },
-    "SZ161815": {
-      "est": 1.008,
-      "est_date": "2026-12-18",
-      "premium": -0.41,
-      "ref_premium": -0.44
-    },
-    "SZ162411": {
-      "est": 0.835,
-      "est_date": "2026-12-18",
-      "premium": -0.41,
-      "ref_premium": -0.44
-    },
     "SZ160225": {
-      "est": 1.388,
-      "est_date": "2026-12-21",
-      "premium": -0.38,
+      "est": 1.402,
+      "est_date": "2026-12-22",
+      "premium": -0.46,
       "ref_premium": null
     },
-    "SZ164705": {
-      "est": 0.996,
+    "SZ162415": {
+      "est": 2.852,
       "est_date": "2026-12-21",
-      "premium": -0.38,
+      "premium": -0.43,
+      "ref_premium": -0.39
+    },
+    "SZ161032": {
+      "est": 2.201,
+      "est_date": "2026-12-22",
+      "premium": -0.42,
       "ref_premium": null
     },
-    "SZ167301": {
-      "est": 1.052,
-      "est_date": "2026-12-21",
-      "premium": -0.38,
+    "SZ160706": {
+      "est": 1.046,
+      "est_date": "2026-12-22",
+      "premium": -0.35,
       "ref_premium": null
     },
-    "SZ160140": {
-      "est": 1.418,
-      "est_date": "2026-12-18",
-      "premium": -0.37,
-      "ref_premium": -0.4
-    },
-    "SZ161725": {
-      "est": 0.611,
-      "est_date": "2026-12-21",
+    "SZ163109": {
+      "est": 0.618,
+      "est_date": "2026-12-22",
       "premium": -0.33,
       "ref_premium": null
     },
-    "SH502000": {
-      "est": 1.703,
-      "est_date": "2026-12-21",
-      "premium": -0.3,
+    "SZ167301": {
+      "est": 1.049,
+      "est_date": "2026-12-22",
+      "premium": -0.32,
       "ref_premium": null
     },
-    "SZ160719": {
-      "est": 1.608,
-      "est_date": "2026-12-18",
-      "premium": -0.26,
-      "ref_premium": -0.29
-    },
     "SZ161726": {
-      "est": 0.37,
+      "est": 0.369,
+      "est_date": "2026-12-22",
+      "premium": -0.29,
+      "ref_premium": null
+    },
+    "SZ160924": {
+      "est": 0.878,
+      "est_date": "2026-12-22",
+      "premium": -0.26,
+      "ref_premium": null
+    },
+    "SH502000": {
+      "est": 1.701,
+      "est_date": "2026-12-22",
+      "premium": -0.26,
+      "ref_premium": null
+    },
+    "SZ168401": {
+      "est": 3.466,
+      "est_date": "2026-12-22",
+      "premium": -0.26,
+      "ref_premium": null
+    },
+    "SZ160632": {
+      "est": 0.291,
+      "est_date": "2026-12-22",
+      "premium": -0.25,
+      "ref_premium": null
+    },
+    "SZ161005": {
+      "est": 2.528,
+      "est_date": "2026-12-22",
+      "premium": -0.25,
+      "ref_premium": null
+    },
+    "SZ164705": {
+      "est": 0.997,
+      "est_date": "2026-12-22",
+      "premium": -0.19,
+      "ref_premium": null
+    },
+    "SZ163407": {
+      "est": 2.492,
+      "est_date": "2026-12-22",
+      "premium": -0.15,
+      "ref_premium": null
+    },
+    "SZ161812": {
+      "est": 1.074,
+      "est_date": "2026-12-22",
+      "premium": -0.15,
+      "ref_premium": null
+    },
+    "SZ168204": {
+      "est": 2.04,
+      "est_date": "2026-12-22",
+      "premium": -0.15,
+      "ref_premium": null
+    },
+    "SH501302": {
+      "est": 1.005,
+      "est_date": "2026-12-22",
+      "premium": -0.12,
+      "ref_premium": null
+    },
+    "SZ162412": {
+      "est": 0.6,
+      "est_date": "2026-12-22",
+      "premium": -0.09,
+      "ref_premium": null
+    },
+    "SZ161116": {
+      "est": 1.328,
       "est_date": "2026-12-21",
-      "premium": -0.2,
+      "premium": -0.08,
+      "ref_premium": -0.04
+    },
+    "SZ161725": {
+      "est": 0.607,
+      "est_date": "2026-12-22",
+      "premium": 0.0,
       "ref_premium": null
     },
     "SZ164701": {
-      "est": 1.395,
-      "est_date": "2026-12-18",
-      "premium": -0.06,
-      "ref_premium": -0.1
-    },
-    "SZ161812": {
-      "est": 1.073,
+      "est": 1.383,
       "est_date": "2026-12-21",
-      "premium": -0.06,
-      "ref_premium": null
-    },
-    "SZ165513": {
-      "est": 0.826,
-      "est_date": "2026-12-18",
       "premium": 0.0,
       "ref_premium": 0.0
     },
-    "SZ162415": {
-      "est": 2.847,
-      "est_date": "2026-12-18",
-      "premium": -0.03,
-      "ref_premium": -0.07
-    },
-    "SZ161116": {
-      "est": 1.337,
-      "est_date": "2026-12-18",
+    "SZ165513": {
+      "est": 0.82,
+      "est_date": "2026-12-21",
       "premium": 0.0,
       "ref_premium": 0.0
     },
     "SZ160216": {
-      "est": 0.538,
-      "est_date": "2026-12-18",
-      "premium": 0.0,
-      "ref_premium": 0.0
-    },
-    "SZ163109": {
-      "est": 0.617,
+      "est": 0.535,
       "est_date": "2026-12-21",
-      "premium": 0.0,
-      "ref_premium": null
+      "premium": 0.2,
+      "ref_premium": 0.22
     },
-    "SH501302": {
-      "est": 1.004,
+    "SH501300": {
+      "est": 0.922,
       "est_date": "2026-12-21",
-      "premium": 0.0,
-      "ref_premium": null
+      "premium": 0.3,
+      "ref_premium": 0.33
     },
-    "SZ163407": {
-      "est": 2.487,
+    "SZ160140": {
+      "est": 1.409,
       "est_date": "2026-12-21",
-      "premium": 0.06,
-      "ref_premium": null
+      "premium": 0.35,
+      "ref_premium": 0.38
     },
     "SH501043": {
       "est": 1.396,
-      "est_date": "2026-12-21",
-      "premium": 0.12,
+      "est_date": "2026-12-22",
+      "premium": 0.35,
       "ref_premium": null
     },
     "SZ162719": {
-      "est": 2.785,
-      "est_date": "2026-12-18",
-      "premium": 0.21,
-      "ref_premium": 0.18
-    },
-    "SH501300": {
-      "est": 0.921,
-      "est_date": "2026-12-18",
-      "premium": 0.59,
-      "ref_premium": 0.56
+      "est": 2.812,
+      "est_date": "2026-12-21",
+      "premium": 0.56,
+      "ref_premium": 0.6
     },
     "SZ161126": {
-      "est": 2.265,
-      "est_date": "2026-12-18",
-      "premium": 0.62,
-      "ref_premium": 0.58
-    },
-    "SZ160644": {
-      "est": 1.324,
-      "est_date": "2026-12-18",
-      "premium": 1.19,
-      "ref_premium": 0.42
-    },
-    "SZ161127": {
-      "est": 2.066,
-      "est_date": "2026-12-18",
-      "premium": 1.35,
-      "ref_premium": 1.32
-    },
-    "SZ164906": {
-      "est": 0.78,
-      "est_date": "2026-12-18",
-      "premium": 1.97,
-      "ref_premium": -0.37
+      "est": 2.278,
+      "est_date": "2026-12-21",
+      "premium": 0.73,
+      "ref_premium": 0.76
     },
     "SZ161124": {
-      "est": 0.768,
-      "est_date": "2026-12-21",
-      "premium": 2.91,
+      "est": 0.772,
+      "est_date": "2026-12-22",
+      "premium": 1.56,
       "ref_premium": null
     },
+    "SZ161127": {
+      "est": 2.063,
+      "est_date": "2026-12-21",
+      "premium": 1.59,
+      "ref_premium": 1.62
+    },
+    "SZ161815": {
+      "est": 0.991,
+      "est_date": "2026-12-21",
+      "premium": 1.67,
+      "ref_premium": 1.71
+    },
     "SH501312": {
-      "est": 2.177,
-      "est_date": "2026-12-18",
-      "premium": 3.79,
-      "ref_premium": 3.76
+      "est": 2.197,
+      "est_date": "2026-12-21",
+      "premium": 3.13,
+      "ref_premium": 3.17
     },
     "SZ161125": {
-      "est": 2.976,
-      "est_date": "2026-12-18",
-      "premium": 5.16,
-      "ref_premium": 5.13
+      "est": 2.996,
+      "est_date": "2026-12-21",
+      "premium": 5.04,
+      "ref_premium": 5.07
     },
     "SZ161130": {
-      "est": 4.18,
-      "est_date": "2026-12-18",
-      "premium": 8.54,
-      "ref_premium": 8.5
+      "est": 4.193,
+      "est_date": "2026-12-21",
+      "premium": 8.25,
+      "ref_premium": 8.29
     },
     "SZ161128": {
-      "est": 6.034,
-      "est_date": "2026-12-18",
-      "premium": 8.99,
-      "ref_premium": 8.96
+      "est": 6.052,
+      "est_date": "2026-12-21",
+      "premium": 9.05,
+      "ref_premium": 9.08
     },
     "SZ161226": {
-      "est": 1.151,
-      "est_date": "2026-12-21",
-      "premium": 11.9,
-      "ref_premium": 11.66
+      "est": 1.133,
+      "est_date": "2026-12-22",
+      "premium": 12.43,
+      "ref_premium": 12.81
     },
     "SH501225": {
-      "est": 2.503,
-      "est_date": "2026-12-18",
-      "premium": 23.31,
-      "ref_premium": 23.49
+      "est": 2.483,
+      "est_date": "2026-12-21",
+      "premium": 23.9,
+      "ref_premium": 23.88
     }
   },
   "nameMap": {
