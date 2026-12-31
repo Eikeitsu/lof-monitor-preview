@@ -1,323 +1,323 @@
 {
-  "updated": "2026-12-30 14:55",
+  "updated": "2026-12-31 09:48",
   "premiumMap": {
-    "SZ168401": {
-      "est": 3.12,
-      "est_date": "2026-12-30",
-      "premium": -2.32,
-      "ref_premium": null
-    },
-    "SZ160644": {
-      "est": 1.33,
-      "est_date": "2026-12-29",
-      "premium": -1.91,
-      "ref_premium": -1.55
-    },
-    "SZ164824": {
-      "est": 1.336,
-      "est_date": "2026-12-29",
-      "premium": -1.35,
-      "ref_premium": -1.35
-    },
-    "SZ160416": {
-      "est": 2.174,
-      "est_date": "2026-12-29",
-      "premium": -1.08,
-      "ref_premium": -1.07
-    },
-    "SH501018": {
-      "est": 1.873,
-      "est_date": "2026-12-29",
-      "premium": -1.03,
-      "ref_premium": -0.51
-    },
-    "SZ162411": {
-      "est": 0.874,
-      "est_date": "2026-12-29",
-      "premium": -1.0,
-      "ref_premium": -1.0
-    },
-    "SZ160723": {
-      "est": 2.123,
-      "est_date": "2026-12-29",
-      "premium": -0.95,
-      "ref_premium": -0.94
-    },
-    "SZ161005": {
-      "est": 2.499,
-      "est_date": "2026-12-30",
-      "premium": -0.94,
-      "ref_premium": null
-    },
-    "SZ161032": {
-      "est": 2.208,
-      "est_date": "2026-12-30",
-      "premium": -0.94,
-      "ref_premium": null
-    },
-    "SZ161129": {
-      "est": 1.766,
-      "est_date": "2026-12-29",
-      "premium": -0.94,
-      "ref_premium": -0.9
-    },
     "SZ160639": {
-      "est": 0.862,
-      "est_date": "2026-12-30",
-      "premium": -0.93,
+      "est": 0.865,
+      "est_date": "2026-12-31",
+      "premium": -1.28,
       "ref_premium": null
     },
-    "SZ160632": {
-      "est": 0.3,
-      "est_date": "2026-12-30",
-      "premium": -0.88,
+    "SZ160225": {
+      "est": 1.379,
+      "est_date": "2026-12-31",
+      "premium": -1.14,
       "ref_premium": null
     },
-    "SZ162719": {
-      "est": 2.922,
-      "est_date": "2026-12-29",
-      "premium": -0.87,
-      "ref_premium": -0.86
-    },
-    "SZ160706": {
-      "est": 1.036,
-      "est_date": "2026-12-30",
-      "premium": -0.69,
+    "SZ168401": {
+      "est": 3.038,
+      "est_date": "2026-12-31",
+      "premium": -1.13,
       "ref_premium": null
     },
-    "SH501025": {
-      "est": 1.883,
-      "est_date": "2026-12-30",
-      "premium": -0.65,
+    "SZ163109": {
+      "est": 0.592,
+      "est_date": "2026-12-31",
+      "premium": -1.0,
       "ref_premium": null
     },
-    "SZ167301": {
-      "est": 1.095,
-      "est_date": "2026-12-30",
-      "premium": -0.58,
+    "SZ164705": {
+      "est": 1.011,
+      "est_date": "2026-12-31",
+      "premium": -0.99,
       "ref_premium": null
     },
-    "SZ163113": {
-      "est": 0.822,
-      "est_date": "2026-12-30",
-      "premium": -0.55,
-      "ref_premium": null
-    },
-    "SZ160216": {
-      "est": 0.532,
-      "est_date": "2026-12-29",
-      "premium": -0.54,
-      "ref_premium": -0.53
-    },
-    "SZ160924": {
-      "est": 0.894,
-      "est_date": "2026-12-30",
-      "premium": -0.53,
+    "SH502000": {
+      "est": 1.658,
+      "est_date": "2026-12-31",
+      "premium": -0.95,
       "ref_premium": null
     },
     "SZ168204": {
-      "est": 2.046,
+      "est": 2.052,
+      "est_date": "2026-12-31",
+      "premium": -0.9,
+      "ref_premium": null
+    },
+    "SZ164824": {
+      "est": 1.322,
       "est_date": "2026-12-30",
-      "premium": -0.53,
+      "premium": -0.9,
+      "ref_premium": -0.88
+    },
+    "SH501025": {
+      "est": 1.888,
+      "est_date": "2026-12-31",
+      "premium": -0.82,
+      "ref_premium": null
+    },
+    "SZ163113": {
+      "est": 0.826,
+      "est_date": "2026-12-31",
+      "premium": -0.79,
+      "ref_premium": null
+    },
+    "SZ161227": {
+      "est": 1.213,
+      "est_date": "2026-12-31",
+      "premium": -0.75,
+      "ref_premium": null
+    },
+    "SZ163407": {
+      "est": 2.52,
+      "est_date": "2026-12-31",
+      "premium": -0.63,
+      "ref_premium": null
+    },
+    "SZ161032": {
+      "est": 2.215,
+      "est_date": "2026-12-31",
+      "premium": -0.63,
+      "ref_premium": null
+    },
+    "SZ164906": {
+      "est": 0.78,
+      "est_date": "2026-12-30",
+      "premium": -0.55,
+      "ref_premium": 0.0
+    },
+    "SZ160632": {
+      "est": 0.301,
+      "est_date": "2026-12-31",
+      "premium": -0.54,
+      "ref_premium": null
+    },
+    "SZ162415": {
+      "est": 2.853,
+      "est_date": "2026-12-30",
+      "premium": -0.52,
+      "ref_premium": -0.5
+    },
+    "SZ160644": {
+      "est": 1.301,
+      "est_date": "2026-12-30",
+      "premium": -0.52,
+      "ref_premium": -0.48
+    },
+    "SZ161005": {
+      "est": 2.489,
+      "est_date": "2026-12-31",
+      "premium": -0.46,
+      "ref_premium": null
+    },
+    "SZ160706": {
+      "est": 1.037,
+      "est_date": "2026-12-31",
+      "premium": -0.45,
+      "ref_premium": null
+    },
+    "SZ161124": {
+      "est": 0.761,
+      "est_date": "2026-12-31",
+      "premium": -0.44,
+      "ref_premium": null
+    },
+    "SZ160717": {
+      "est": 0.661,
+      "est_date": "2026-12-31",
+      "premium": -0.44,
+      "ref_premium": null
+    },
+    "SZ160924": {
+      "est": 0.891,
+      "est_date": "2026-12-31",
+      "premium": -0.43,
       "ref_premium": null
     },
     "SZ161725": {
       "est": 0.63,
-      "est_date": "2026-12-30",
-      "premium": -0.52,
+      "est_date": "2026-12-31",
+      "premium": -0.43,
       "ref_premium": null
     },
-    "SZ160717": {
-      "est": 0.662,
-      "est_date": "2026-12-30",
-      "premium": -0.5,
+    "SZ167301": {
+      "est": 1.092,
+      "est_date": "2026-12-31",
+      "premium": -0.37,
       "ref_premium": null
     },
-    "SZ163208": {
-      "est": 1.355,
-      "est_date": "2026-12-29",
-      "premium": -0.49,
-      "ref_premium": -0.48
-    },
-    "SZ161124": {
-      "est": 0.759,
+    "SZ160216": {
+      "est": 0.531,
       "est_date": "2026-12-30",
-      "premium": -0.47,
-      "ref_premium": null
-    },
-    "SZ164705": {
-      "est": 1.014,
-      "est_date": "2026-12-30",
-      "premium": -0.44,
-      "ref_premium": null
-    },
-    "SZ161227": {
-      "est": 1.211,
-      "est_date": "2026-12-30",
-      "premium": -0.41,
-      "ref_premium": null
-    },
-    "SZ162415": {
-      "est": 2.869,
-      "est_date": "2026-12-29",
-      "premium": -0.32,
-      "ref_premium": -0.32
-    },
-    "SZ161815": {
-      "est": 0.99,
-      "est_date": "2026-12-29",
-      "premium": -0.31,
-      "ref_premium": -0.31
-    },
-    "SZ164906": {
-      "est": 0.782,
-      "est_date": "2026-12-29",
-      "premium": -0.25,
-      "ref_premium": -0.34
-    },
-    "SZ160140": {
-      "est": 1.444,
-      "est_date": "2026-12-29",
-      "premium": -0.24,
-      "ref_premium": -0.23
-    },
-    "SZ160719": {
-      "est": 1.564,
-      "est_date": "2026-12-29",
-      "premium": -0.22,
-      "ref_premium": -0.21
+      "premium": -0.34,
+      "ref_premium": -0.33
     },
     "SZ161127": {
-      "est": 2.019,
-      "est_date": "2026-12-29",
-      "premium": -0.15,
-      "ref_premium": -0.15
-    },
-    "SH501302": {
-      "est": 1.022,
+      "est": 1.995,
       "est_date": "2026-12-30",
-      "premium": -0.14,
-      "ref_premium": null
+      "premium": -0.34,
+      "ref_premium": -0.32
     },
     "SZ162412": {
-      "est": 0.583,
-      "est_date": "2026-12-30",
-      "premium": 0.0,
+      "est": 0.585,
+      "est_date": "2026-12-31",
+      "premium": -0.32,
       "ref_premium": null
     },
-    "SZ161812": {
-      "est": 1.033,
+    "SZ160140": {
+      "est": 1.426,
       "est_date": "2026-12-30",
-      "premium": -0.06,
+      "premium": -0.31,
+      "ref_premium": -0.3
+    },
+    "SZ160719": {
+      "est": 1.553,
+      "est_date": "2026-12-30",
+      "premium": -0.21,
+      "ref_premium": -0.19
+    },
+    "SZ161812": {
+      "est": 1.034,
+      "est_date": "2026-12-31",
+      "premium": -0.18,
       "ref_premium": null
     },
     "SZ165513": {
-      "est": 0.801,
-      "est_date": "2026-12-29",
-      "premium": 0.0,
-      "ref_premium": 0.09
-    },
-    "SH502000": {
-      "est": 1.642,
+      "est": 0.794,
       "est_date": "2026-12-30",
       "premium": 0.0,
-      "ref_premium": null
-    },
-    "SH501043": {
-      "est": 1.384,
-      "est_date": "2026-12-30",
-      "premium": 0.0,
-      "ref_premium": null
-    },
-    "SZ161831": {
-      "est": 0.646,
-      "est_date": "2026-12-30",
-      "premium": 0.11,
-      "ref_premium": null
+      "ref_premium": 0.0
     },
     "SH501300": {
-      "est": 0.92,
-      "est_date": "2026-12-29",
-      "premium": 0.11,
-      "ref_premium": 0.12
+      "est": 0.919,
+      "est_date": "2026-12-30",
+      "premium": 0.06,
+      "ref_premium": 0.08
     },
     "SZ161726": {
-      "est": 0.354,
-      "est_date": "2026-12-30",
-      "premium": 0.2,
+      "est": 0.356,
+      "est_date": "2026-12-31",
+      "premium": 0.0,
       "ref_premium": null
     },
-    "SZ163109": {
-      "est": 0.59,
-      "est_date": "2026-12-30",
-      "premium": 0.25,
+    "SH501302": {
+      "est": 1.019,
+      "est_date": "2026-12-31",
+      "premium": 0.18,
       "ref_premium": null
     },
     "SZ161116": {
-      "est": 1.301,
-      "est_date": "2026-12-29",
-      "premium": 0.26,
-      "ref_premium": 0.27
-    },
-    "SZ163407": {
-      "est": 2.511,
+      "est": 1.292,
       "est_date": "2026-12-30",
-      "premium": 0.32,
+      "premium": 0.2,
+      "ref_premium": 0.22
+    },
+    "SH501043": {
+      "est": 1.384,
+      "est_date": "2026-12-31",
+      "premium": 0.28,
       "ref_premium": null
     },
-    "SZ160225": {
-      "est": 1.371,
+    "SZ160416": {
+      "est": 2.164,
       "est_date": "2026-12-30",
-      "premium": 0.59,
+      "premium": 0.33,
+      "ref_premium": 0.35
+    },
+    "SZ163208": {
+      "est": 1.343,
+      "est_date": "2026-12-30",
+      "premium": 0.46,
+      "ref_premium": 0.47
+    },
+    "SZ162411": {
+      "est": 0.863,
+      "est_date": "2026-12-30",
+      "premium": 0.47,
+      "ref_premium": 0.48
+    },
+    "SZ161831": {
+      "est": 0.645,
+      "est_date": "2026-12-31",
+      "premium": 0.51,
       "ref_premium": null
     },
     "SZ164701": {
-      "est": 1.352,
-      "est_date": "2026-12-29",
-      "premium": 0.75,
-      "ref_premium": 0.75
+      "est": 1.344,
+      "est_date": "2026-12-30",
+      "premium": 0.62,
+      "ref_premium": 0.64
+    },
+    "SZ162719": {
+      "est": 2.898,
+      "est_date": "2026-12-30",
+      "premium": 1.12,
+      "ref_premium": 1.13
     },
     "SZ161126": {
-      "est": 2.306,
-      "est_date": "2026-12-29",
-      "premium": 1.41,
-      "ref_premium": 1.42
+      "est": 2.295,
+      "est_date": "2026-12-30",
+      "premium": 1.52,
+      "ref_premium": 1.54
+    },
+    "SZ160723": {
+      "est": 2.089,
+      "est_date": "2026-12-30",
+      "premium": 1.65,
+      "ref_premium": 1.67
+    },
+    "SZ161815": {
+      "est": 0.97,
+      "est_date": "2026-12-30",
+      "premium": 1.8,
+      "ref_premium": 1.81
+    },
+    "SH501018": {
+      "est": 1.838,
+      "est_date": "2026-12-30",
+      "premium": 1.83,
+      "ref_premium": 1.84
+    },
+    "SZ161129": {
+      "est": 1.733,
+      "est_date": "2026-12-30",
+      "premium": 2.05,
+      "ref_premium": 2.07
     },
     "SH501312": {
-      "est": 2.136,
-      "est_date": "2026-12-29",
-      "premium": 3.1,
-      "ref_premium": 3.11
+      "est": 2.104,
+      "est_date": "2026-12-30",
+      "premium": 3.07,
+      "ref_premium": 3.08
     },
     "SZ161125": {
-      "est": 3.009,
-      "est_date": "2026-12-29",
-      "premium": 4.57,
-      "ref_premium": 4.58
-    },
-    "SZ161130": {
-      "est": 4.169,
-      "est_date": "2026-12-29",
-      "premium": 8.61,
-      "ref_premium": 8.61
+      "est": 2.985,
+      "est_date": "2026-12-30",
+      "premium": 4.14,
+      "ref_premium": 4.16
     },
     "SZ161128": {
-      "est": 6.002,
-      "est_date": "2026-12-29",
-      "premium": 8.65,
-      "ref_premium": 8.65
+      "est": 5.966,
+      "est_date": "2026-12-30",
+      "premium": 7.91,
+      "ref_premium": 7.92
+    },
+    "SZ161130": {
+      "est": 4.14,
+      "est_date": "2026-12-30",
+      "premium": 8.61,
+      "ref_premium": 8.63
     },
     "SZ161226": {
-      "est": 1.114,
-      "est_date": "2026-12-30",
-      "premium": 12.15,
-      "ref_premium": 12.38
+      "est": 1.089,
+      "est_date": "2026-12-31",
+      "premium": 13.24,
+      "ref_premium": 13.99
     },
     "SH501225": {
-      "est": 2.339,
-      "est_date": "2026-12-29",
-      "premium": 19.45,
-      "ref_premium": 19.45
+      "est": 2.314,
+      "est_date": "2026-12-30",
+      "premium": 18.71,
+      "ref_premium": 18.9
     }
   },
   "nameMap": {
@@ -379,16 +379,16 @@
     "501018": {
       "status": "closed",
       "status_text": "暂停申购",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": 0.0,
       "big_quota": null
     },
     "501025": {
-      "status": "open",
-      "status_text": "正常申购",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "status": "closed",
+      "status_text": "暂停申购",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": null,
       "big_quota": null
     },
@@ -409,18 +409,18 @@
       "big_quota": null
     },
     "501300": {
-      "status": "limited",
-      "status_text": "限制大额",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "status": "closed",
+      "status_text": "暂停申购",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": 50000000.0,
       "big_quota": null
     },
     "501302": {
-      "status": "open",
-      "status_text": "正常申购",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "status": "closed",
+      "status_text": "暂停申购",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": null,
       "big_quota": null
     },
@@ -491,8 +491,8 @@
     "160644": {
       "status": "closed",
       "status_text": "暂停申购",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": 10000.0,
       "big_quota": null
     },
@@ -505,26 +505,26 @@
       "big_quota": null
     },
     "160717": {
-      "status": "open",
-      "status_text": "正常申购",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "status": "closed",
+      "status_text": "暂停申购",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": null,
       "big_quota": null
     },
     "160719": {
       "status": "closed",
       "status_text": "暂停申购",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": 5.0,
       "big_quota": null
     },
     "160723": {
       "status": "closed",
       "status_text": "暂停申购",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": 5.0,
       "big_quota": null
     },
@@ -555,16 +555,16 @@
     "161116": {
       "status": "closed",
       "status_text": "暂停申购",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": 10.0,
       "big_quota": null
     },
     "161124": {
-      "status": "limited",
-      "status_text": "限制大额",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "status": "closed",
+      "status_text": "暂停申购",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": 3000.0,
       "big_quota": null
     },
@@ -665,10 +665,10 @@
       "big_quota": null
     },
     "161831": {
-      "status": "open",
-      "status_text": "正常申购",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "status": "closed",
+      "status_text": "暂停申购",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": null,
       "big_quota": null
     },
@@ -769,10 +769,10 @@
       "big_quota": null
     },
     "165513": {
-      "status": "open",
-      "status_text": "正常申购",
-      "redeem_status": "open",
-      "redeem_status_text": "正常赎回",
+      "status": "closed",
+      "status_text": "暂停申购",
+      "redeem_status": "closed",
+      "redeem_status_text": "暂停赎回",
       "quota": null,
       "big_quota": null
     },
